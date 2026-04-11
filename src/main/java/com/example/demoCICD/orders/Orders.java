@@ -13,6 +13,6 @@ public class Orders {
 
     @GetMapping("/all")
     public List<String> products(){
-        return Arrays.asList("Samsung", "apple", "LG");
+        return Arrays.asList("Samsung", "apple", "LG", "Release 1");
     }
 }
